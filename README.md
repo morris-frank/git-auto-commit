@@ -1,4 +1,4 @@
-<img src="icons/icon.png" align="left" width="160" hspace="16" alt="git-auto-commit logo: a Note Block">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="git-auto-commit icon">
 
 <h3>git-auto-commit</h3>
 
